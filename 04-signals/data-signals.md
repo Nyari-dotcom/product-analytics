@@ -4,22 +4,33 @@
 
 ## Leading indicators
 
-_The biggest drop-off stage from Module 1, and two leading indicators that would move users past it, each with why._
+**Biggest drop-off from Module 1:** Activation
+
+- **Trial-to-financial-data import rate:** Importing financial data is the first meaningful step towards experiencing the product's value. This indicator tells you whether users are overcoming the initial onboarding friction and getting their data into the platform.
+- **Financial model activation rate:** Importing data alone doesn't guarantee that users are experiencing value. Running a financial model indicates that users are progressing from data setup to actively using the product's core functionality.
 
 _____
 
 ## Lagging indicators
 
-_The lagging result that confirms your strategy worked, and why._
+- **Trial-to-paid conversion rate:** It measures whether users who experience the product's core value see enough benefit to commit to a paid subscription.
 
 _____
 
 ## The data pattern
 
-_The pattern you saw in each of the five metrics (a Cliff, a Slow Leak, a Ceiling or Unclear)._
+**Metric patterns:**
 
-_Whether your leading indicator moved with trial-to-paid conversion, and what you observed._
+- **Trial-to-Paid Conversion Rate:** Cliff
+- **Financial Modeling Feature Usage %:** Cliff
+- **Get Started Import Feature Usage %:** Cliff
+- **Average Session Duration:** Cliff
+- **Average Sessions Per User:** Unclear
 
-_Your updated hypothesis: FinWise's biggest growth opportunity and the leading indicator you'd focus on, and why._
+**Leading indicator tested:** Trial-to-financial-data import rate against Trial-to-Paid Conversion Rate: it did not move with conversion.
+
+**What I observed:** Trial-to-financial-data import rate was a slow leak whilst financial mode activation rate was flat
+
+**Updated hypothesis:** I now believe FinWise’s biggest growth opportunity is improving trial user activation, and the leading indicator I would focus on is Trial-to-financial-data import rate because importing data is the first step towards experiencing the product’s core value and converting to paid.
 
 _____
